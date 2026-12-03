@@ -1,6 +1,10 @@
 # Petal & Bloom — Floral Boutique Landing Page
 
-A responsive, multi-section front-end website concept for a floral boutique. Built with semantic HTML5 and custom CSS3, the project showcases a complete landing-page layout for presenting floral products, services, pricing, and brand content.
+A responsive, multi-section front-end website concept for a floral boutique. Built with semantic HTML5 and custom CSS3, the project showcases a landing-page experience for presenting floral products, services, pricing, and brand content.
+
+## Website Preview
+
+![Petal & Bloom homepage](homepage.png)
 
 ## Overview
 
@@ -30,6 +34,7 @@ Petal & Bloom is a static website concept designed to give a floral boutique a w
 floral-boutique-landing-page/
 ├── index.html
 ├── README.md
+├── homepage.png
 ├── css/
 │   ├── style.css
 │   └── all.css
@@ -53,7 +58,6 @@ The page includes descriptive metadata, a viewport declaration, visible keyboard
 
 ## Future Improvements
 
-- Add a real screenshot preview of the homepage.
 - Verify all navigation targets and external links.
 - Test the layout across common mobile, tablet, and desktop viewport sizes.
 - Connect forms and interactive elements if the project is later extended beyond a static front-end concept.
